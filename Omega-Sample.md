@@ -22,6 +22,10 @@ Below are different code snippets for constructing analytic features used in thi
 
 ****R code for constructing an __omega sample__****
 
+
+Following is the constructed __omega sample__ for this project
+****Spreadsheet****
+
 ___________________________________________________________________________________________________________________
 
 Aspects of this project were presented at the following conference and within the below listed publication:
