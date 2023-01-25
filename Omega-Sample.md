@@ -1,6 +1,6 @@
 This repository presents information about a project on trauma patient mortality prediction based on using machine learning models versus Trauma Injury Severity Score (TRISS). Modeling based on US National Trauma Database data for Calendar years 2007 and 2008. Data were randomly split into training (70%) and testing (30%) datasets. Fitted models were examined using calibration curve plots fitted on test data. 
 
-An omega sample was also constructed. This sample was a simulated dataset of every possible data combination possible in the super population for variables used in modeling (i.e., features used in TRISS). The dataset was then scored based on the used gradient boosting tree, artificial neural network, and TRISS models to predict trauma patient mortality. This sample serves as a look-up table for predictions.
+An omega sample was also constructed. This sample was a simulated dataset of every possible data combination possible in the super population for variables used in modeling (i.e., features used in TRISS). The dataset was then scored based on gradient boosting tree, artificial neural network, and TRISS models to predict trauma patient mortality. The sample serves as a look-up table with predictions. Table also lists the amount of support for each unique data combination in the training dataset.
 
 ________________________________________________________________________________________________________________
 
