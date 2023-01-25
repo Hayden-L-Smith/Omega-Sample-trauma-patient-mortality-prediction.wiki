@@ -24,7 +24,7 @@ Below are different code snippets for constructing analytic features used in thi
 
 _____________________________________________________________________________________________________________________
 
-Following is the constructed __omega sample__ for this project
+Following is the constructed __omega sample__ for this project:
 ****Spreadsheet****
 
 ___________________________________________________________________________________________________________________
