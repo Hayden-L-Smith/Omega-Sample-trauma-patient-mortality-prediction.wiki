@@ -2,6 +2,8 @@ __This repository presents information about a project on trauma patient mortali
 
 An omega sample was also constructed. This sample was a simulated dataset of every possible data combination possible in the super population. The dataset was then scored based on the used gradient boosting tree, artificial neural network, and TRISS models to predict trauma patient mortality. This sample serves as a look-up table for predictions.
 
+________________________________________________________________________________________________________________
+
 The following is the fitted calibration plot and an excerpt of the omega sample:
 
 ![Image](https://user-images.githubusercontent.com/32366642/214624883-800db14a-6f2d-4a2f-8568-61f51415d2ca.jpg)
