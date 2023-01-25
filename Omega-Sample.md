@@ -12,7 +12,7 @@ The following is the fitted calibration plot and an excerpt of the omega sample:
 ____________________________________________________________________________________________________________________
 
 
-Below are different code snippets for constructing analytic features used in this project****
+Below are different code snippets for constructing analytic features used in this project
 
 ****R code for fitting a gradient boosting machine****
 
