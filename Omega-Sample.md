@@ -21,3 +21,10 @@ Below are different code snippets for constructing analytic features used in thi
 ****SAS code for fitting a calibration curve****
 
 ****R code for constructing an __omega sample__****
+
+___________________________________________________________________________________________________________________
+
+Aspects of this project were presented at the following conference and within the below listed publication:
+?????????? Conference
+
+?????????? Journal
