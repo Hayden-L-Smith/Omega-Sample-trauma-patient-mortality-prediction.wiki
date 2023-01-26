@@ -18,7 +18,7 @@ Below are different code snippets for constructing analytic features used in thi
 
 ****Python code for fitting an artificial neural network****
 
-****SAS code for fitting a calibration curve****
+****SAS code for fitting a calibration curve:****
 [Calibration Curve for Trauma Patient Mortality (SAS Code).txt](https://github.com/Hayden-L-Smith/Omega-Sample-trauma-patient-mortality-prediction/files/10512729/Calibration.Curve.for.Trauma.Patient.Mortality.SAS.Code.txt)
 
 
