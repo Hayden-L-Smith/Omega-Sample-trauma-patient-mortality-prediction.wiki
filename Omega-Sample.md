@@ -15,6 +15,7 @@ ________________________________________________________________________________
 Below are different code snippets for constructing analytic features used in this project
 
 ****R code for fitting a gradient boosting machine****
+[Gradient Boosting Tree for Trauma Patient Mortality Plus Partial Dependence Plot (R Code).txt](https://github.com/Hayden-L-Smith/Omega-Sample-trauma-patient-mortality-prediction/files/10548211/Gradient.Boosting.Tree.for.Trauma.Patient.Mortality.Plus.Partial.Dependence.Plot.R.Code.txt)
 
 
 ****Python code for fitting an artificial neural network:****
