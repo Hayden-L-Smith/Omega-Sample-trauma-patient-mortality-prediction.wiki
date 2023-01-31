@@ -42,6 +42,6 @@ ________________________________________________________________________________
 
 Aspects of this project were presented at the following conference and within the below listed publication:
 
-?Conference?
+Conference: TBA
 
-?Journal?
+Journal: TBA
