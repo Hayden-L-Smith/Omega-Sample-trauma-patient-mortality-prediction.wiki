@@ -30,6 +30,8 @@ Below are different code snippets for constructing analytic features used in thi
 
 
 ****R code for constructing an __omega sample__****
+[Constructing Omega Sample for Trauma Patient Mortality Project (R Code).txt](https://github.com/Hayden-L-Smith/Omega-Sample-trauma-patient-mortality-prediction/files/10547770/Constructing.Omega.Sample.for.Trauma.Patient.Mortality.Project.R.Code.txt)
+
 
 _____________________________________________________________________________________________________________________
 
