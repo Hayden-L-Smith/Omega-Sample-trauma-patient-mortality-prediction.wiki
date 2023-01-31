@@ -16,7 +16,9 @@ Below are different code snippets for constructing analytic features used in thi
 
 ****R code for fitting a gradient boosting machine****
 
-****Python code for fitting an artificial neural network****
+****Python code for fitting an artificial neural network:****
+[Neural Network for Trauma Patient Mortality (Python Code).txt](https://github.com/Hayden-L-Smith/Omega-Sample-trauma-patient-mortality-prediction/files/10547704/Neural.Network.for.Trauma.Patient.Mortality.Python.Code.txt)
+
 
 ****SAS code for fitting a calibration curve:****
 [Calibration Curve for Trauma Patient Mortality (SAS Code).txt](https://github.com/Hayden-L-Smith/Omega-Sample-trauma-patient-mortality-prediction/files/10512729/Calibration.Curve.for.Trauma.Patient.Mortality.SAS.Code.txt)
