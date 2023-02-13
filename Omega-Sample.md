@@ -51,4 +51,6 @@ Aspects of this project were presented at the following conference and within th
 
 Smith HL, Hurdelbrink JR. Use of omega samples for black box prediction algorithms. Society for Epidemiologic Research (SER) 2023 Mid-Year Meeting, Virtual, February 27-March 3, 2023. 
 
-Journal: TBA
+****Journal:****
+
+TBA
