@@ -38,7 +38,7 @@ Below are different code snippets for constructing analytic features used in thi
 
 _____________________________________________________________________________________________________________________
 
-Following is the constructed __omega sample__ for this project (predictions based on random 70% of 2007-8 data):
+Following is the constructed __omega sample__ for this project (predictions based on random 70% of 2007-8 data). The file can serve as a look-up table for probabilities of mortality given covariate combinations.
 
 
 [Omega Completed Final Train Set.csv](https://github.com/Hayden-L-Smith/Omega-Sample-trauma-patient-mortality-prediction/files/10665375/Omega.Completed.Final.Train.Set.csv)
